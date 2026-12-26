@@ -14,5 +14,8 @@ describe("Impressum", () => {
     expect(
       screen.getByText("rac-asta-vorsitz [at] rheinahrcampus.de"),
     ).toBeInTheDocument();
+    // Third-party photos are credited.
+    expect(screen.getByRole("heading", { name: "Bildnachweise" })).toBeInTheDocument();
+    expect(screen.getByText(/Foto © Hochschule Koblenz/)).toBeInTheDocument();
   });
 });

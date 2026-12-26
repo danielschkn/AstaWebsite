@@ -122,6 +122,18 @@ export default function Impressum() {
           werden wir derartige Inhalte umgehend entfernen.
         </p>
       </div>
+
+      {/* Credits for third-party photos ("Inhalte Dritter … gekennzeichnet",
+          see above). Add a line here for every photo that isn't AStA's own. */}
+      <div>
+        <h2 className="text-xl font-bold mb-1">Bildnachweise</h2>
+        <ul className="text-gray-700 list-disc pl-5">
+          <li>
+            Startseite, Innenhof des RheinAhrCampus Remagen: Foto © Hochschule
+            Koblenz
+          </li>
+        </ul>
+      </div>
     </section>
   );
 }

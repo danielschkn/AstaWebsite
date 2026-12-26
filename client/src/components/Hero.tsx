@@ -7,6 +7,9 @@
 // the photo). The photo is the LCP image, so it loads eagerly with high
 // priority.
 //
+// Photo: inner courtyard of the RheinAhrCampus, © Hochschule Koblenz (from
+// hs-koblenz.de; credited in the Impressum under "Bildnachweise").
+//
 // The big rounded bottom-right corner is the home hero's signature from the
 // design concept (smaller on phones so it doesn't eat the buttons' corner).
 
